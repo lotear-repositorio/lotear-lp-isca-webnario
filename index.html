@@ -457,6 +457,56 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
 
   .form-wrap{animation:none}}
 
+.hero-wb{display:inline-grid;grid-template-columns:auto auto;align-items:center;justify-content:start;column-gap:8px;row-gap:2px;margin-top:12px;padding:8px 12px;background:rgba(13,27,42,.78);border:1px solid rgba(76,175,131,.55);border-radius:3px;color:#fff;text-decoration:none}
+@media(max-width:960px){.hero-visual{height:310px!important;min-height:310px!important}}
+.hero-wb i{width:7px;height:7px;border-radius:50%;background:var(--green)}
+.hero-wb b{font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:1.2px;text-transform:uppercase;color:var(--green)}
+.hero-wb span{grid-column:2;font-size:12px;font-weight:500}
+.wbs{padding:48px 20px}
+.wbs-card{max-width:620px;margin:0 auto;background:rgba(76,175,131,.07);border:1px solid rgba(76,175,131,.28);padding:28px 22px}
+.wbs-kicker{font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-bottom:10px}
+.wbs h3{font-family:'Playfair Display',serif;font-size:24px;line-height:1.25;margin-bottom:20px}
+.wbs h3 em{color:var(--gold)}
+.wbs ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:12px}
+.wbs li{position:relative;padding-left:26px;font-size:15px;line-height:1.5}
+.wbs li::before{content:'✓';position:absolute;left:0;color:var(--green);font-weight:600}
+.wbs-who{border-top:1px solid rgba(76,175,131,.22);padding-top:18px}
+.wbs-who small{display:block;font-family:var(--mono);font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.wbs-row{display:flex;align-items:center;gap:16px}
+.wbs-ava{position:relative;flex:none;width:112px;height:112px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1.5px var(--gold)}
+.wbs-ava img{position:absolute;width:208px;height:auto;max-width:none;left:-47px;top:-13px}
+.wbs-id{display:grid;gap:3px}
+.wbs-id strong{font-size:17px}
+.wbs-id span{font-size:13px;line-height:1.4;color:var(--muted)}
+.wbs-nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.wbs-nums b{display:block;font-family:'Playfair Display',serif;font-size:23px;color:var(--gold);margin-bottom:3px}
+.wbs-nums span{display:block;font-size:12px;line-height:1.45;color:var(--muted)}
+.wbs-date{font-size:14px;font-weight:600;color:var(--gold);margin:18px 0 14px}
+.wbs .nav-btn{display:inline-block}
+@media(max-width:960px){
+.hero{min-height:0!important}
+.hero-visual{height:200px!important;min-height:200px!important}
+.hero-eyebrow,.hero-tag,.ebook-float,.sp-pulse{display:none!important}
+.hero-h1-wrap{bottom:14px!important;left:16px!important;right:16px!important}
+.hero-h1{font-size:23px!important;line-height:1.12!important}
+.hero-wb{column-gap:7px!important;margin-top:9px!important;padding:6px 9px!important}
+.hero-wb b{font-size:9px!important;letter-spacing:.6px!important}
+.hero-wb span{font-size:11px!important}
+.hero-form-col{padding:12px 14px 24px!important}
+.funnel-steps,.form-sub,.fcard-title{display:none!important}
+.fcard{padding:14px!important}
+#form-fields .fg{margin-bottom:10px!important}
+#form-fields .fg label{margin-bottom:4px!important}
+#form-fields .btn-submit{margin-top:4px!important}
+}
+.social-line{display:none}
+@media(max-width:960px){.social-line{display:block;text-align:center;font-size:12px;color:var(--muted);margin-top:10px}.social-line b{color:#fff;font-weight:600}.social-line i{font-style:normal;color:var(--gold)}.urgency-strip{display:none!important}#form-fields .trust-note{margin-top:8px}}
+.cp-date{font-size:16px;font-weight:600;color:var(--gold);margin-bottom:6px}
+.confirm-presence{padding:14px 4px!important}
+.cp-cal{display:inline-block;margin-top:14px;padding:8px;font-size:13px;color:#fff;text-decoration:underline}
+.cp-list{list-style:none;padding:16px 0 0;margin:12px 0 0;border-top:1px solid rgba(76,175,131,.22);display:grid;gap:9px;text-align:left}
+.cp-list li{position:relative;padding-left:22px;font-size:13px;line-height:1.45}
+.cp-list li::before{content:'✓';position:absolute;left:0;color:var(--green)}
 .wb-box{background:rgba(76,175,131,.08);border:1px solid rgba(76,175,131,.28);padding:12px 16px;margin-bottom:14px;border-radius:2px}
 .wb-date{font-family:var(--mono);font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);margin-bottom:4px}
 .wb-title{font-size:13px;font-weight:600;color:#fff;margin-bottom:3px}
@@ -497,6 +547,7 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
     <div class="hero-tag">São Paulo · SP</div>
     <div class="hero-h1-wrap">
       <h1 class="hero-h1">O mapa certo<br>para comprar Studios<br><em>em São Paulo.</em></h1>
+      <a class="hero-wb" href="#form" data-track-cta="cta_hero_webinar"><i></i><b>Você também ganha uma vaga</b><span>Webinar ao vivo e gratuito · <span id="hero-wb-date"></span></span></a>
     </div>
 
     <div class="ebook-float">
@@ -526,7 +577,7 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
 
       </div>
 
-      <p class="form-sub">Preencha abaixo e receba o guia direto no seu WhatsApp em instantes.</p>
+      <p class="form-sub">Preencha abaixo e receba o guia em instantes.</p>
       <div class="fcard">
         <div class="fcard-title">Acesse gratuitamente</div>
 
@@ -536,14 +587,14 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
             <label>Nome</label>
             <div class="iw">
               <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-              <input type="text" id="fn" placeholder="Como prefere ser chamado">
+              <input type="text" id="fn" name="name" autocomplete="name" placeholder="Como prefere ser chamado">
             </div>
           </div>
           <div class="fg">
             <label>WhatsApp</label>
             <div class="iw">
               <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.67 9.81 19.79 19.79 0 0 1 1.6 1.18 2 2 0 0 1 3.58 0h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 7.91a16 16 0 0 0 8.18 8.18l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 24 16.92z"/></svg>
-              <input type="tel" id="fw" placeholder="(00) 00000-0000"><span class="wa-ic wa-vi"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9" stroke-linecap="round"/></svg></span><span class="wa-ic wa-ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></span><span class="wa-ic wa-wn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+              <input type="tel" id="fw" name="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000"><span class="wa-ic wa-vi"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9" stroke-linecap="round"/></svg></span><span class="wa-ic wa-ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></span><span class="wa-ic wa-wn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
             </div>
             <div class="wa-em" id="wa-em"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg><span>Este número não tem WhatsApp. Verifique para receber o guia.</span></div>
           </div>
@@ -551,7 +602,7 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
             <label>E-mail</label>
             <div class="iw">
               <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              <input type="email" id="fe" placeholder="seu@email.com">
+              <input type="email" id="fe" name="email" autocomplete="email" placeholder="seu@email.com">
             </div>
           </div>
 
@@ -561,27 +612,30 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
             Baixar o guia agora
           </button>
 
-          <div class="wb-box" style="margin-top:12px">
-            <div class="wb-date" id="wb-date-display"></div>
-            <div class="wb-title">✓ Você também ganha uma vaga no webinário ao vivo</div>
-            <div class="wb-desc">Análise de empreendimento real da curadoria · <span id="wb-desc-date"></span> · sem gravação</div>
-          </div>
+          <div class="social-line"><b>+1.200</b> pessoas já têm &nbsp;·&nbsp; <i>★</i> <b>4.9</b></div>
 
           <div class="trust-note">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            Seus dados são usados apenas para envio do material.
+            O guia chega pelo WhatsApp oficial da Lotear, junto com os nossos conteúdos.
           </div>
         </div>
 
         <!-- Confirmacao de presenca -->
         <div class="confirm-presence" id="confirm-presence">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-          <h3>Confirma sua presenca?</h3>
-          <p>Dia <strong id="confirm-date-short"></strong> &mdash; analise de empreendimentos reais, ao vivo</p>
+          <h3>Sua vaga está reservada</h3>
+          <div class="cp-date" id="cp-date"></div>
+          <p>Ao vivo, com Viviane Rodrigues, há mais de 10 anos no mercado imobiliário. Não fica gravado.</p>
           <div class="confirm-actions">
-            <button class="confirm-btn confirm-btn-yes" onclick="confirmarPresenca('Confirmado')">Confirmar presenca</button>
+            <button class="confirm-btn confirm-btn-yes" onclick="confirmarPresenca('Confirmado')">Confirmar presença</button>
             <button class="confirm-btn confirm-btn-maybe" onclick="confirmarPresenca('Talvez')">Talvez</button>
           </div>
+          <a class="cp-cal" id="cp-cal" href="#" target="_blank" rel="noopener">📅 Colocar na minha agenda</a>
+          <ul class="cp-list">
+            <li>Os 3 erros de quem compra sem conhecer o mercado</li>
+            <li>O mapa de bairros e o potencial de crescimento</li>
+            <li>HIS, HMP, R2V e NR na prática</li>
+          </ul>
         </div>
 
         <!-- Sucesso ebook -->
@@ -591,7 +645,7 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
             <polyline points="22 4 12 14.01 9 11.01"/>
           </svg>
           <h3>Cadastro confirmado!</h3>
-          <p class="success-sub">Vaga no webinário de <strong id="success-webinar-date"></strong> reservada</p>
+          <p class="success-sub">Vaga no Webinar de <strong id="success-webinar-date"></strong> reservada</p>
           <div class="wa-preview">
             <div class="wa-preview-header">
               <span class="wa-preview-avatar"><svg viewBox="0 0 24 24" fill="#fff" style="width:16px;height:16px;display:block"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>
@@ -616,16 +670,6 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
 
 <!-- ── URGENCY STRIP ── -->
 <div class="urgency-strip">
-  <div class="urg-item">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-    <span><strong>+1.200</strong> pessoas já têm o guia</span>
-  </div>
-  <div class="urg-sep"></div>
-  <div class="urg-item">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-    <span>Webinario ao vivo: <strong id="urg-date-short"></strong></span>
-  </div>
-  <div class="urg-sep"></div>
   <div class="urg-item">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
     <span>Avaliação <strong>4.9/5</strong> pelos leitores</span>
@@ -676,7 +720,7 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
       <div class="b-num">03</div>
       <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
       <div class="b-title">O glossário do mercado</div>
-      <div class="b-desc">HIS, HMP, R2V e NR — o que cada sigla significa na prática e como impacta o valor e a segurança jurídica do seu investimento.</div>
+      <div class="b-desc">HIS, HMP, R2V e NR — o que cada sigla significa na prática e como impacta o valor e a segurança jurídica da sua compra.</div>
     </div>
     <div class="benefit">
       <div class="b-num">04</div>
@@ -688,23 +732,39 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
       <div class="b-num">05</div>
       <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
       <div class="b-title">A curadoria Lotear</div>
-      <div class="b-desc">Os critérios que a Lotear usa para selecionar cada empreendimento: localização, incorporadora, potencial de valorização e segurança jurídica.</div>
+      <div class="b-desc">Os critérios que a Lotear usa para selecionar cada empreendimento: localização, incorporadora, potencial da região e segurança jurídica.</div>
     </div>
     <div class="benefit" style="background:var(--navy-2);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;">
       <div class="b-num" style="position:static;font-size:80px;color:rgba(201,168,76,.06);line-height:1;margin-bottom:auto"></div>
-      <p style="font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:20px">"Grandes patrimônios não são construídos por acaso — são construídos com estratégia."</p>
+      <p style="font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:20px">"Uma boa compra não acontece por acaso. Começa com informação."</p>
       <a href="#form" class="nav-btn" style="font-size:10px" data-track-cta="cta_beneficios">Quero o guia &rarr;</a>
     </div>
   </div>
 </section>
 
-<!-- ── DEPOIMENTO ── -->
-<div class="testimonial-block">
-  <div class="t-avatar">RM</div>
-  <div>
-    <div class="t-stars">★★★★★</div>
-    <p class="t-text">"Entrei no mercado sem entender nada de HIS e HMP. O Guia + Webinar foram as únicas fontes que explicaram de forma direta o impacto no valor. Comprei meu primeiro studio em 45 dias."</p>
-    <span class="t-author">Ricardo M. · Comprador · São Paulo</span>
+<!-- ── WEBINAR ── -->
+<div class="wbs" data-track-section="webinar">
+  <div class="wbs-card">
+    <div class="wbs-kicker">Webinar ao vivo e gratuito</div>
+    <h3>No Webinar, <em>você vai ver:</em></h3>
+    <ul>
+      <li>Os 3 erros de quem compra Studios em SP sem conhecer o mercado</li>
+      <li>O mapa de bairros e o potencial de crescimento</li>
+      <li>HIS · HMP · R2V · NR, mostrados na prática</li>
+    </ul>
+    <div class="wbs-who">
+      <small>Quem apresenta</small>
+      <div class="wbs-row">
+        <div class="wbs-ava"><img src="/assets/viviane.jpg" alt="Viviane Rodrigues" width="208" height="226" loading="lazy"></div>
+        <div class="wbs-id"><strong>Viviane Rodrigues</strong><span>Sócia e Diretora Comercial da Lotear</span></div>
+      </div>
+      <div class="wbs-nums">
+        <div><b>+10 anos</b><span>no mercado imobiliário, em SP e no RJ</span></div>
+        <div><b>+25 anos</b><span>em gestão comercial de grandes empresas nacionais e multinacionais</span></div>
+      </div>
+    </div>
+    <div class="wbs-date" id="wbs-date"></div>
+    <a href="#form" class="nav-btn" data-track-cta="cta_webinar">Garantir minha vaga &rarr;</a>
   </div>
 </div>
 
@@ -713,7 +773,7 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
   <div class="gloss-inner">
     <div class="gloss-left">
       <h3>Você vai entender o que <em>ninguém explica.</em></h3>
-      <p>O mercado imobiliário de SP tem um vocabulário próprio que intimida quem está de fora. O guia traduz cada sigla em impacto real no seu investimento — sem jargão, sem enrolação.</p>
+      <p>O mercado imobiliário de SP tem um vocabulário próprio que intimida quem está de fora. O guia traduz cada sigla em impacto real na sua compra — sem jargão, sem enrolação.</p>
     </div>
     <div class="gloss-pills">
       <div class="pill">HIS<small>Habitação de Interesse Social</small></div>
@@ -729,15 +789,15 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
   <h3>Perguntas frequentes</h3>
   <div class="faq-item">
     <div class="faq-q">É realmente gratuito? Tem algum compromisso?</div>
-    <div class="faq-a">Sim, 100% gratuito. Não existe taxa, mensalidade ou compromisso de compra. O guia é entregue imediatamente pelo WhatsApp e o webinário é ao vivo, sem obrigação.</div>
+    <div class="faq-a">Sim, 100% gratuito. Não existe taxa, mensalidade ou compromisso de compra. O guia é entregue imediatamente pelo WhatsApp e o Webinar é ao vivo, sem obrigação.</div>
   </div>
   <div class="faq-item">
     <div class="faq-q">Vão me ligar depois querendo vender alguma coisa?</div>
     <div class="faq-a">Nosso modelo é diferente. O conteúdo vem primeiro — a consulta comercial só acontece se você quiser e pedir.</div>
   </div>
   <div class="faq-item">
-    <div class="faq-q">Preciso ter dinheiro para investir agora?</div>
-    <div class="faq-a">Não. O guia e o webinário são para quem está no processo de entender o mercado, independente do prazo. O objetivo é tomar a decisão certa quando chegar a hora.</div>
+    <div class="faq-q">Preciso ter dinheiro para comprar agora?</div>
+    <div class="faq-a">Não. O guia e o Webinar são para quem está no processo de entender o mercado, independente do prazo. O objetivo é tomar a decisão certa quando chegar a hora.</div>
   </div>
   <div class="faq-item">
     <div class="faq-q">Funciona para quem mora fora de SP?</div>
@@ -749,6 +809,7 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
   <div class="f-logo">Lotear · Inteligência Imobiliária · @soulotear</div>
   <div class="f-slogan">Porque a decisão certa começa com informação.</div>
   <div class="f-contact">contato@soulotear.com.br</div>
+  <div class="f-contact">Lotear Inteligência Imobiliária · CRECI-RJ 12853-J · <a href="https://pp.imobilead.me/politica?nome=Lotear%20Intelig%C3%AAncia%20Imobili%C3%A1ria" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Política de Privacidade</a></div>
 </footer>
 
 <!-- ── WHATSAPP FLUTUANTE ── -->
@@ -764,7 +825,7 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
 (function(){
 'use strict';
 
-var MESES_PT=['janeiro','fevereiro','marco','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];function _wDate(){var c=CONFIG.webinarDate;if(!c)return{display:'',short:'',clint:'',detail:''};var p=c.date.split('/');var d=parseInt(p[0]),m=parseInt(p[1])-1,y=p[2];var h=c.time.split(':')[0].replace(/^0/,'');return{display:d+' de '+MESES_PT[m]+' de '+y+' - '+h+'h',short:d+'/'+p[1]+' as '+h+'h',clint:c.date+' '+c.time,detail:d+' - '+MESES_PT[m]+' - '+y+' - '+h+'h'};}function _populateWebinarDates(){var w=_wDate();var el;el=document.getElementById('webinar-date-display');if(el)el.textContent=w.display;el=document.getElementById('urg-date-short');if(el)el.textContent=w.short;el=document.getElementById('confirm-date-short');if(el)el.textContent=w.short;el=document.getElementById('confirm-detail');if(el)el.textContent=w.detail;el=document.getElementById('wb-date-display');if(el)el.textContent='📅 '+w.display.replace(' -',' ·');
+var MESES_PT=['janeiro','fevereiro','marco','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];function _wDate(){var c=CONFIG.webinarDate;if(!c)return{display:'',short:'',clint:'',detail:''};var p=c.date.split('/');var d=parseInt(p[0]),m=parseInt(p[1])-1,y=p[2];var h=c.time.split(':')[0].replace(/^0/,'');return{display:d+' de '+MESES_PT[m]+' de '+y+' - '+h+'h',short:d+'/'+p[1]+' as '+h+'h',clint:c.date+' '+c.time,detail:d+' - '+MESES_PT[m]+' - '+y+' - '+h+'h'};}function _populateCalendar(){var c=CONFIG.webinarDate;if(!c)return;var p=c.date.split('/'),t=c.time.split(':');var ini=new Date(Date.UTC(+p[2],p[1]-1,+p[0],+t[0]+3,+t[1]));if(isNaN(ini))return;var dias=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];var d=document.getElementById('cp-date');if(d)d.textContent=dias[new Date(Date.UTC(+p[2],p[1]-1,+p[0])).getUTCDay()]+', '+p[0]+'/'+p[1]+', às '+t[0].replace(/^0/,'')+'h'+(t[1]&&t[1]!=='00'?t[1]:'');var a=document.getElementById('cp-cal');if(a){var z=function(x){return x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'')};a.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Webinar Lotear: como comprar Studios em SP')+'&dates='+z(ini)+'/'+z(new Date(ini.getTime()+36e5))+'&details='+encodeURIComponent('Ao vivo, com Viviane Rodrigues. O link de acesso chega no WhatsApp oficial da Lotear.');a.onclick=function(){clearTimeout(STATE._presenceTimeout);if(typeof fbq!=='undefined')fbq('trackCustom','AddToCalendar')}}}function _populateWebinarDates(){_populateCalendar();var w=_wDate();var el;el=document.getElementById('webinar-date-display');if(el)el.textContent=w.display;el=document.getElementById('urg-date-short');if(el)el.textContent=w.short;['hero-wb-date','wbs-date'].forEach(function(i){var x=document.getElementById(i);if(x&&w.short)x.textContent=w.short.replace(' as ',' às ')});el=document.getElementById('confirm-date-short');if(el)el.textContent=w.short;el=document.getElementById('confirm-detail');if(el)el.textContent=w.detail;el=document.getElementById('wb-date-display');if(el)el.textContent='📅 '+w.display.replace(' -',' ·');
 el=document.getElementById('wb-desc-date');if(el&&CONFIG.webinarDate){var _h=CONFIG.webinarDate.time.split(':')[0].replace(/^0/,'');el.textContent=CONFIG.webinarDate.date.slice(0,5)+' · '+_h+'h';}}
 var CONFIG={pixelId:'2152403845552453',apiEndpoint:'/api/lead',productName:'Guia Studios SP',productCategory:'guia_studios_sp',lpSlug:'guia-investidor-studios-sp',webinarDate:{date:'20/12/2026',time:'20:00'}};
 var STATE={utms:{},fbc:null,fbp:null,fbclid:null,gclid:null,geo:null,device:{},leadData:null,engagement:{maxScroll:0,sectionsViewed:[],ctaClicks:0,timeStart:Date.now(),formStartTime:null},_evBuf:[]};
@@ -777,7 +838,7 @@ function waitForGeo(ms){return new Promise(function(resolve){if(STATE.geo&&STATE
 function setupSectionObservers(){var secs=document.querySelectorAll('[data-track-section]');if(!window.IntersectionObserver)return;var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var n=e.target.getAttribute('data-track-section');if(STATE.engagement.sectionsViewed.indexOf(n)===-1){STATE.engagement.sectionsViewed.push(n);if(typeof fbq!=='undefined')fbq('track','ViewContent',{content_name:n,content_category:CONFIG.productCategory});_bufPixel('ViewContent',{content_name:n,content_category:CONFIG.productCategory})}obs.unobserve(e.target)}})},{threshold:0.5});secs.forEach(function(s){obs.observe(s)})}
 function setupCTATracking(){document.querySelectorAll('[data-track-cta]').forEach(function(b){b.addEventListener('click',function(){STATE.engagement.ctaClicks++;var cn=b.getAttribute('data-track-cta')||'cta';if(typeof fbq!=='undefined')fbq('track','AddToWishlist',{content_name:cn,content_category:CONFIG.productCategory});_bufPixel('AddToWishlist',{content_name:cn,content_category:CONFIG.productCategory})})})}
 function setupFormTracking(){var f=document.querySelector('[data-track-form]');if(!f)return;var started=false;f.querySelectorAll('input').forEach(function(field){field.addEventListener('focus',function(){if(!started){started=true;STATE.engagement.formStartTime=Date.now();if(typeof fbq!=='undefined')fbq('track','InitiateCheckout',{content_name:'form_start',content_category:CONFIG.productCategory});_bufPixel('InitiateCheckout',{content_name:'form_start',content_category:CONFIG.productCategory})}})})}
-function setupPhoneMask(){var ph=document.getElementById('fw');if(!ph)return;ph.addEventListener('input',function(e){var el=e.target,start=el.selectionStart,end=el.selectionEnd,old=el.value,v=old.replace(/\D/g,'');if(v.length>11)v=v.slice(0,11);var fmt='';if(v.length>6)fmt='('+v.slice(0,2)+') '+v.slice(2,7)+'-'+v.slice(7);else if(v.length>2)fmt='('+v.slice(0,2)+') '+v.slice(2);else if(v.length>0)fmt='('+v;else fmt='';if(fmt===old)return;var digitsBeforeCursor=old.slice(0,start).replace(/\D/g,'').length;el.value=fmt;var newPos=0,count=0;for(var i=0;i<fmt.length;i++){if(/\d/.test(fmt[i])){count++;if(count===digitsBeforeCursor){newPos=i+1;break}}};if(digitsBeforeCursor===0)newPos=0;if(newPos!==undefined&&(_waState==='valid'||_waState==='invalid')){_waSetState('idle');_waChecked=false;}el.setSelectionRange(newPos,newPos)})}
+function setupPhoneMask(){var ph=document.getElementById('fw');if(!ph)return;ph.addEventListener('input',function(e){var el=e.target,start=el.selectionStart,end=el.selectionEnd,old=el.value,v=old.replace(/\D/g,'');if(v.slice(0,2)==='55'&&(v.length===13||(v.length===12&&old.indexOf('+')>-1))){v=v.slice(2);start=end=old.length}if(v.length>11)v=v.slice(0,11);var fmt='';if(v.length>6)fmt='('+v.slice(0,2)+') '+v.slice(2,7)+'-'+v.slice(7);else if(v.length>2)fmt='('+v.slice(0,2)+') '+v.slice(2);else if(v.length>0)fmt='('+v;else fmt='';if(fmt===old)return;var digitsBeforeCursor=old.slice(0,start).replace(/\D/g,'').length;el.value=fmt;if(digitsBeforeCursor>v.length)digitsBeforeCursor=v.length;var newPos=0,count=0;for(var i=0;i<fmt.length;i++){if(/\d/.test(fmt[i])){count++;if(count===digitsBeforeCursor){newPos=i+1;break}}};if(digitsBeforeCursor===0)newPos=0;if(newPos!==undefined&&(_waState==='valid'||_waState==='invalid')){_waSetState('idle');_waChecked=false;}el.setSelectionRange(newPos,newPos)})}
 function generateUUID(){if(crypto&&crypto.randomUUID)return crypto.randomUUID();return'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0;return(c==='x'?r:(r&0x3|0x8)).toString(16)})}
 function getStateCode(s){var m={'acre':'ac','alagoas':'al','amapá':'ap','amazonas':'am','bahia':'ba','ceará':'ce','distrito federal':'df','espírito santo':'es','goiás':'go','maranhão':'ma','mato grosso':'mt','mato grosso do sul':'ms','minas gerais':'mg','pará':'pa','paraíba':'pb','paraná':'pr','pernambuco':'pe','piauí':'pi','rio de janeiro':'rj','rio grande do norte':'rn','rio grande do sul':'rs','rondônia':'ro','roraima':'rr','santa catarina':'sc','são paulo':'sp','sergipe':'se','tocantins':'to'};return m[(s||'').toLowerCase()]||''}
 // SUBMIT com tracking completo
@@ -792,6 +853,9 @@ function getStateCode(s){var m={'acre':'ac','alagoas':'al','amapá':'ap','amazon
 
 /* ─── Submit do formulário (ebook) ─── */
 window.submitLead = async function () {
+  var btn = document.getElementById('btn-submit');
+  if (btn.disabled) return;
+
   var name  = document.getElementById('fn').value.trim();
   var phone = document.getElementById('fw').value.trim();
   var email = document.getElementById('fe').value.trim();
@@ -813,6 +877,7 @@ window.submitLead = async function () {
       }
     } else {
       // Não verificou ainda: valida agora antes de prosseguir
+      btn.disabled=true;
       btn.textContent='Verificando...';
       var _wr=await _waValidate(_sd);
       if(_wr==='invalid'){
@@ -830,7 +895,6 @@ window.submitLead = async function () {
   // Salva dados para reusar no popup e no botão WA
   STATE.leadData = { name: name, email: email, phone: phone };
 
-  var btn = document.getElementById('btn-submit');
   btn.disabled    = true;
   btn.textContent = 'Enviando...';
 

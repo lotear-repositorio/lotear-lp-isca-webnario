@@ -1,3 +1,23 @@
+## ⏳ Aguardando confirmação — 15/12/2026 (conversão e Webinar)
+
+**Arquivos:** `index.html`, `assets/viviane.jpg` (rollback: commit `9c765ca8484b4b709cd38af68239172cbe0b9f96`,
+`index.html` SHA `5a04220f029db3f4369c3111d7e2c53030dcd01c`)
+
+Aprovado por Carlos em mockup:
+- Botão envia no primeiro toque (erro de `btn` indefinido) e trava contra toque duplo.
+- `name`/`autocomplete` nos campos; máscara aceita telefone preenchido com +55.
+- Celular: cadastro inteiro na primeira tela; Webinar e data no selo do topo.
+- Seção "No Webinar, você vai ver" com Viviane Rodrigues (foto e experiência).
+- Tela pós-cadastro com dia, horário, temas e "Colocar na minha agenda".
+- Depoimento fictício removido (botão flutuante do WhatsApp passa a surgir no rodapé ou aos 30s).
+- Textos: aviso do WhatsApp, "Webinar", acentos, e 5 frases sem vocabulário financeiro.
+- Rodapé com CRECI e Política de Privacidade.
+
+`lotear_audit.py`: 28/28. Teste em navegador (390px) com envio e Pixel simulados: OK.
+Falta: cadastro real pelo celular (Clint, Meta, botão da agenda no iPhone/Instagram).
+
+---
+
 ## ⏳ Aguardando confirmação — 15/12/2026 (senha no /admin)
 
 **Arquivos:** `functions/api/update-webinar.js`, `admin.html`, `admin/index.html`,
