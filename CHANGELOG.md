@@ -1,3 +1,15 @@
+## ⏳ Aguardando confirmação — 15/12/2026 (ordem das seções)
+
+**Arquivos:** `index.html` (rollback: commit `7af05c018355202168314d90f70b059129ea6519`, `index.html` SHA `1b0f14205a140fc991779c8c188e7817cf40f43a`)
+
+Aprovado por Carlos em mockup: seção "No Webinar, você vai ver" (com Viviane)
+sobe para logo depois do cadastro, antes de "O que você vai aprender".
+Só mudou o bloco de lugar. Nenhum texto, estilo ou script alterado.
+
+`lotear_audit.py`: 28/28. Teste em navegador (390px) com envio e Pixel simulados: OK.
+
+---
+
 ## ⏳ Aguardando confirmação — 15/12/2026 (conversão e Webinar)
 
 **Arquivos:** `index.html`, `assets/viviane.jpg` (rollback: commit `9c765ca8484b4b709cd38af68239172cbe0b9f96`,
