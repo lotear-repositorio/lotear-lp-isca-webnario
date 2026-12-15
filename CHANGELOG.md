@@ -1,4 +1,6 @@
-## ⏳ Aguardando confirmação — 15/12/2026 (ordem das seções)
+## ✅ Confirmado resolvido — 15/12/2026 (ordem das seções)
+
+> Confirmado por Carlos em 15/12/2026, após cadastro real pelo celular: "Tudo testado ate o item 5. Perfeito, muito rapido e sem erros. Agendamento no google certinho".
 
 **Arquivos:** `index.html` (rollback: commit `7af05c018355202168314d90f70b059129ea6519`, `index.html` SHA `1b0f14205a140fc991779c8c188e7817cf40f43a`)
 
@@ -10,7 +12,9 @@ Só mudou o bloco de lugar. Nenhum texto, estilo ou script alterado.
 
 ---
 
-## ⏳ Aguardando confirmação — 15/12/2026 (conversão e Webinar)
+## ✅ Confirmado resolvido — 15/12/2026 (conversão e Webinar)
+
+> Confirmado por Carlos em 15/12/2026, após cadastro real pelo celular: "Tudo testado ate o item 5. Perfeito, muito rapido e sem erros. Agendamento no google certinho".
 
 **Arquivos:** `index.html`, `assets/viviane.jpg` (rollback: commit `9c765ca8484b4b709cd38af68239172cbe0b9f96`,
 `index.html` SHA `5a04220f029db3f4369c3111d7e2c53030dcd01c`)
@@ -26,7 +30,7 @@ Aprovado por Carlos em mockup:
 - Rodapé com CRECI e Política de Privacidade.
 
 `lotear_audit.py`: 28/28. Teste em navegador (390px) com envio e Pixel simulados: OK.
-Falta: cadastro real pelo celular (Clint, Meta, botão da agenda no iPhone/Instagram).
+Em observação: contagem de leads no Gerenciador de Anúncios (conferir em 16/12).
 
 ---
 
