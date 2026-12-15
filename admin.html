@@ -52,6 +52,11 @@ button:disabled{background:#21262d;color:#484f58;cursor:not-allowed}
     <input type="time" id="tm" value="20:00" oninput="upd()">
     <div class="hint">Padrao: 20:00 (horario de Brasilia)</div>
   </div>
+  <div class="field">
+    <label>Senha</label>
+    <input type="password" id="pw" autocomplete="current-password" oninput="upd()">
+    <div class="hint">A mesma senha do /sala-admin</div>
+  </div>
   <div class="prev" id="prev">
     <div class="prev-label">Pre-visualizacao</div>
     <div class="prev-row"><span class="pk">LP</span><span class="pv" id="pd"></span></div>
@@ -76,7 +81,7 @@ function upd(){
   document.getElementById("pc").textContent=fC(d,t);
   document.getElementById("ps").textContent=fS(d,t);
   document.getElementById("prev").style.display="block";
-  document.getElementById("btn").disabled=false;
+  document.getElementById("btn").disabled=!document.getElementById("pw").value;
 }
 async function loadCur(){
   try{
@@ -101,7 +106,7 @@ async function save(){
   st.className="st load";st.textContent="Enviando...";
   document.getElementById("note").style.display="none";
   try{
-    var r=await fetch("/api/update-webinar",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({date:fDDMM(d),time:t})});
+    var r=await fetch("/api/update-webinar",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({date:fDDMM(d),time:t,password:document.getElementById("pw").value})});
     var res=await r.json();
     if(res.ok){
       st.className="st ok";st.textContent="Commit "+res.sha+" enviado";

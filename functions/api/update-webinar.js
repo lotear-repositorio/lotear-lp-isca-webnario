@@ -35,6 +35,32 @@ function utf8ToB64(str) {
   return btoa(binary);
 }
 
+const json = (data, status) => new Response(JSON.stringify(data), { status, headers: CORS });
+
+// Compara os hashes, para o tempo de resposta nao revelar a senha.
+async function senhaConfere(recebida, correta) {
+  if (typeof recebida !== 'string' || !recebida) return false;
+  const hash = async (s) => new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)));
+  const [a, b] = await Promise.all([hash(recebida), hash(correta)]);
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a[i] ^ b[i];
+  return diff === 0;
+}
+
+// date e time vao parar dentro de um <script> do index.html: so passam neste formato exato.
+function dataValida(date) {
+  if (typeof date !== 'string') return false;
+  const m = /^(\d{2})\/(\d{2})\/(20\d{2})$/.exec(date);
+  if (!m) return false;
+  const [d, mes, ano] = [+m[1], +m[2], +m[3]];
+  const dt = new Date(Date.UTC(ano, mes - 1, d));
+  return dt.getUTCFullYear() === ano && dt.getUTCMonth() === mes - 1 && dt.getUTCDate() === d;
+}
+
+function horaValida(time) {
+  return typeof time === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(time);
+}
+
 export async function onRequestGet(context) {
   const token = context.env.GITHUB_TOKEN;
   if (!token) return new Response(JSON.stringify({ error: 'GITHUB_TOKEN nao configurado' }), { status: 500, headers: CORS });
@@ -51,16 +77,25 @@ export async function onRequestGet(context) {
 }
 
 export async function onRequestPost(context) {
-  const token = context.env.GITHUB_TOKEN;
-  if (!token) return new Response(JSON.stringify({ error: 'GITHUB_TOKEN nao configurado' }), { status: 500, headers: CORS });
+  const senha = context.env.ADMIN_PASSWORD;
+  if (!senha) return json({ error: 'ADMIN_PASSWORD nao configurada' }, 500);
 
   let body;
   try { body = await context.request.json(); } catch {
-    return new Response(JSON.stringify({ error: 'Payload invalido' }), { status: 400, headers: CORS });
+    return json({ error: 'Payload invalido' }, 400);
+  }
+
+  if (!(await senhaConfere(body?.password, senha))) {
+    await new Promise((r) => setTimeout(r, 800));
+    return json({ error: 'Senha incorreta' }, 401);
   }
 
   const { date, time } = body;
-  if (!date || !time) return new Response(JSON.stringify({ error: 'date e time sao obrigatorios' }), { status: 400, headers: CORS });
+  if (!dataValida(date)) return json({ error: 'Data invalida (use dd/mm/aaaa)' }, 400);
+  if (!horaValida(time)) return json({ error: 'Horario invalido (use hh:mm)' }, 400);
+
+  const token = context.env.GITHUB_TOKEN;
+  if (!token) return json({ error: 'GITHUB_TOKEN nao configurado' }, 500);
 
   try {
     const fileData = await getFileFromGitHub(token);

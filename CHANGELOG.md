@@ -1,3 +1,15 @@
+## ⏳ Aguardando confirmação — 15/12/2026 (senha no /admin)
+
+**Arquivos:** `functions/api/update-webinar.js`, `admin.html`, `admin/index.html`,
+`webinar-admin.html` (rollback: commit `7decfb7762be4278a59f1d525cdfbeb5f8220103`)
+
+`POST /api/update-webinar` não pedia senha e gravava `date`/`time` sem validar
+no `index.html`. Agora exige a senha `ADMIN_PASSWORD` (a mesma do `/sala-admin`)
+e só aceita data `dd/mm/aaaa` e hora `hh:mm`. As 3 páginas de admin ganharam
+o campo Senha. `index.html` não foi alterado.
+
+---
+
 ## ✅ Timeout ajustado para 15s — 12/08/2026
 
 **Commit:** `index.html`: `3b249f1` (rollback SHA: `5532a3355c3cfeac53cef9c2d961ab1f8f772441`)
