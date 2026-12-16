@@ -1,4 +1,6 @@
-## ⏳ Aguardando confirmação — 15/12/2026 (legenda do R2V)
+## ✅ Confirmado resolvido — 15/12/2026 (legenda do R2V)
+
+> Confirmado por Carlos em 15/12/2026, após ver na página: "Apareceu, ok".
 
 **Arquivos:** `index.html` (rollback: commit `ee66d72b95bc09b56c1d5170432db4de18ebbd61`,
 `index.html` SHA `c4b682492e04331eac4c1254bb5a33cbf2943c6b`)
