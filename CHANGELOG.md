@@ -1,3 +1,16 @@
+## ⏳ Aguardando confirmação — 15/12/2026 (legenda do R2V)
+
+**Arquivos:** `index.html` (rollback: commit `ee66d72b95bc09b56c1d5170432db4de18ebbd61`,
+`index.html` SHA `c4b682492e04331eac4c1254bb5a33cbf2943c6b`)
+
+Aprovado por Carlos antes do fim da janela de medição (22/12), por ser correção de erro.
+Única mudança visível: no glossário, `R2V` passa de "Residencial de 2 Vias" (errado) para "Residencial Vertical".
+Considerar esta data ao ler a conversão de 15/12 a 22/12.
+
+`lotear_audit.py`: 28/28.
+
+---
+
 ## ✅ Confirmado resolvido — 15/12/2026 (SEO e IAs, parte A)
 
 > Confirmado por Carlos em 15/12/2026, após abrir a página no ar: "ok".
