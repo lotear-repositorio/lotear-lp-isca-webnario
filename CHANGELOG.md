@@ -1,3 +1,20 @@
+## ⏳ Aguardando confirmação — 15/12/2026 (SEO e IAs, parte A)
+
+**Arquivos:** `index.html` (só o `<head>`), `functions/api/update-webinar.js`, `functions/sala-admin/index.js`,
+`_headers`, `robots.txt`, `sitemap.xml` (rollback: commit `3c88ead5c07040d5974c3c14723ac0549d29fb7e`,
+`index.html` SHA `5e2b4656029554746cedf3dd0e0abba9c5b83946`)
+
+Aprovado por Carlos em mockup. Nada muda no que o lead vê.
+- JSON-LD do Webinar com a data certa e quem apresenta; JSON-LD novo com Lotear, CRECI, Instagram e Viviane.
+- A troca semanal no /admin grava a data também no `startDate` do JSON-LD (lido por Google e IAs sem JavaScript).
+- `sitemap.xml` com o guia.
+- `noindex` nas telas de admin, no PDF do guia e nos `.md`. `robots.txt` sem `Disallow`, para o robô conseguir ler o `noindex`.
+
+`lotear_audit.py`: 28/28. Cadastro simulado em 3 semanas: `tag_data`, `data_hora_webinar`, Pixel e link da agenda idênticos à versão anterior.
+Falta conferir: a próxima troca real de data no /admin.
+
+---
+
 ## ✅ Confirmado resolvido — 15/12/2026 (ordem das seções)
 
 > Confirmado por Carlos em 15/12/2026, após cadastro real pelo celular: "Tudo testado ate o item 5. Perfeito, muito rapido e sem erros. Agendamento no google certinho".

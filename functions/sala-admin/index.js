@@ -15,6 +15,7 @@ function paginaHtml({ currentLink, currentDate, error, saved }) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Sala do webinar - Lotear</title>
 <style>
   body{font-family:Calibri,Arial,sans-serif;background:#0D1B2A;color:#FFFFFF;max-width:640px;margin:40px auto;padding:0 20px}

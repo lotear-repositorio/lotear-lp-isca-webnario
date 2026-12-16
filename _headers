@@ -13,3 +13,19 @@
 
 /admin/*
   Cache-Control: no-store
+
+# Fora do Google e das IAs: telas internas, PDF do guia e documentos do repositorio.
+/admin
+  X-Robots-Tag: noindex
+
+/admin/*
+  X-Robots-Tag: noindex
+
+/webinar-admin
+  X-Robots-Tag: noindex
+
+/assets/*.pdf
+  X-Robots-Tag: noindex
+
+/*.md
+  X-Robots-Tag: noindex

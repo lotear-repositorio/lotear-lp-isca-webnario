@@ -102,12 +102,16 @@ export async function onRequestPost(context) {
     const sha = fileData.sha;
     const content = b64ToUtf8(fileData.content);
 
-    const updated = content.replace(
-      /webinarDate:\{date:'[^']+',time:'[^']+'\}/,
-      `webinarDate:{date:'${date}',time:'${time}'}`
-    );
+    const configRe = /webinarDate:\{date:'[^']+',time:'[^']+'\}/;
+    if (!configRe.test(content)) return json({ error: 'webinarDate nao encontrado no arquivo' }, 422);
 
-    if (updated === content) return new Response(JSON.stringify({ error: 'webinarDate nao encontrado no arquivo' }), { status: 422, headers: CORS });
+    // A mesma data vai para o JSON-LD do Event, que Google e IAs leem sem rodar JavaScript.
+    const [dia, mes, ano] = date.split('/');
+    const updated = content
+      .replace(configRe, `webinarDate:{date:'${date}',time:'${time}'}`)
+      .replace(/"startDate":"[^"]*"/, `"startDate":"${ano}-${mes}-${dia}T${time}:00-03:00"`);
+
+    if (updated === content) return json({ error: 'Essa data e esse horario ja estao na pagina' }, 422);
 
     const encoded = utf8ToB64(updated);
     const putResp = await fetch(`https://api.github.com/repos/${REPO}/contents/${FILE}`, {
