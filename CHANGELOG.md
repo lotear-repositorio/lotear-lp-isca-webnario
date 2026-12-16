@@ -1,4 +1,6 @@
-## ⏳ Aguardando confirmação — 15/12/2026 (SEO e IAs, parte A)
+## ✅ Confirmado resolvido — 15/12/2026 (SEO e IAs, parte A)
+
+> Confirmado por Carlos em 15/12/2026, após abrir a página no ar: "ok".
 
 **Arquivos:** `index.html` (só o `<head>`), `functions/api/update-webinar.js`, `functions/sala-admin/index.js`,
 `_headers`, `robots.txt`, `sitemap.xml` (rollback: commit `3c88ead5c07040d5974c3c14723ac0549d29fb7e`,
