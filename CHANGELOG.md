@@ -1,3 +1,12 @@
+## ⏳ Aguardando confirmação — 22/12/2026 (contraste, ícone e foto)
+
+**Arquivos:** `webinar/index.html`, `favicon.ico` (novo), `assets/viviane.webp` (novo) (rollback: commit `10d60fe`).
+
+Na página `/webinar`: letra do botão escura, rodapé mais claro e foto em webp. `favicon.ico` vale para o site inteiro.
+`index.html`, `functions/` e o link da sala sem mudança. Publicado com o ok do Carlos, com os anúncios em análise na Meta.
+
+---
+
 ## ⏳ Aguardando confirmação — 22/12/2026 (página da aula em /webinar)
 
 **Arquivos:** `webinar/index.html` (novo), `functions/api/update-webinar.js`, `webinar-admin.html` (rollback: commit `28f80ce`).
