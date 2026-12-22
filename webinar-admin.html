@@ -115,6 +115,7 @@ async function save(){
     if(res.ok){
       st.className="st ok";st.textContent="Commit "+res.sha+" — deploy em ~2 min";
       document.getElementById("note").style.display="block";
+      if(res.aviso){st.className="st err";st.textContent=res.aviso;document.getElementById("btn").disabled=false;}
       document.getElementById("cur").textContent=fDisp(d,t);
     } else {
       throw new Error(res.error||"Erro desconhecido");

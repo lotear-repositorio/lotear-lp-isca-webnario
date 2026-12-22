@@ -1,3 +1,14 @@
+## ⏳ Aguardando confirmação — 22/12/2026 (página da aula em /webinar)
+
+**Arquivos:** `webinar/index.html` (novo), `functions/api/update-webinar.js`, `webinar-admin.html` (rollback: commit `28f80ce`).
+
+Página só para anúncios novos (`noindex`). A principal, `/r/` e `/sala-admin` não mudaram.
+- Mesmo envio da principal: `/api/lead`, tag, data, eventos do Pixel, campos e WhatsApp. Só mudam `page_url` e `event_id`.
+- A troca de data no admin grava nas duas páginas; se a segunda falhar, o painel avisa.
+- `lotear_audit.py` na página nova: 24/28; os 4 ❌ conferem textos da página principal. `index.html` sem mudança.
+
+---
+
 ## ✅ Confirmado resolvido — 15/12/2026 (legenda do R2V)
 
 > Confirmado por Carlos em 15/12/2026, após ver na página: "Apareceu, ok".

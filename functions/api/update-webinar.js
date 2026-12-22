@@ -1,5 +1,7 @@
 const REPO = 'lotear-repositorio/lotear-lp-isca-webnario';
 const FILE = 'index.html';
+// Pagina da aula (anuncios): recebe a mesma data, depois da principal.
+const FILE_AULA = 'webinar/index.html';
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
@@ -8,8 +10,8 @@ const CORS = {
   'Content-Type': 'application/json',
 };
 
-async function getFileFromGitHub(token) {
-  const api = `https://api.github.com/repos/${REPO}/contents/${FILE}`;
+async function getFileFromGitHub(token, file = FILE) {
+  const api = `https://api.github.com/repos/${REPO}/contents/${file}`;
   const resp = await fetch(api, {
     headers: { Authorization: `token ${token}`, 'User-Agent': 'cloudflare-pages-function' },
   });
@@ -98,34 +100,50 @@ export async function onRequestPost(context) {
   if (!token) return json({ error: 'GITHUB_TOKEN nao configurado' }, 500);
 
   try {
-    const fileData = await getFileFromGitHub(token);
-    const sha = fileData.sha;
-    const content = b64ToUtf8(fileData.content);
+    const commit = await gravarData(token, FILE, date, time);
 
-    const configRe = /webinarDate:\{date:'[^']+',time:'[^']+'\}/;
-    if (!configRe.test(content)) return json({ error: 'webinarDate nao encontrado no arquivo' }, 422);
+    // A pagina principal ja foi salva: falha aqui vira aviso, nunca erro dela.
+    let commitAula = null;
+    let aviso;
+    try {
+      commitAula = await gravarData(token, FILE_AULA, date, time);
+    } catch (e) {
+      aviso = `A pagina /webinar NAO foi atualizada: ${e.message}. Salve de novo.`;
+    }
 
-    // A mesma data vai para o JSON-LD do Event, que Google e IAs leem sem rodar JavaScript.
-    const [dia, mes, ano] = date.split('/');
-    const updated = content
-      .replace(configRe, `webinarDate:{date:'${date}',time:'${time}'}`)
-      .replace(/"startDate":"[^"]*"/, `"startDate":"${ano}-${mes}-${dia}T${time}:00-03:00"`);
+    if (!commit && !commitAula && !aviso) return json({ error: 'Essa data e esse horario ja estao na pagina' }, 422);
 
-    if (updated === content) return json({ error: 'Essa data e esse horario ja estao na pagina' }, 422);
-
-    const encoded = utf8ToB64(updated);
-    const putResp = await fetch(`https://api.github.com/repos/${REPO}/contents/${FILE}`, {
-      method: 'PUT',
-      headers: { Authorization: `token ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'cloudflare-pages-function' },
-      body: JSON.stringify({ message: `admin: atualiza webinario para ${date} ${time}`, content: encoded, sha }),
-    });
-
-    if (!putResp.ok) { const err = await putResp.json(); throw new Error(err.message || 'Falha no commit'); }
-    const result = await putResp.json();
-    return new Response(JSON.stringify({ ok: true, sha: result.commit.sha.slice(0, 7), date, time }), { status: 200, headers: CORS });
+    return json({ ok: true, sha: commit || commitAula || '', date, time, aviso }, 200);
   } catch (e) {
     return new Response(JSON.stringify({ error: e.message }), { status: 502, headers: CORS });
   }
+}
+
+// Grava a data num arquivo do site. Devolve o commit, ou null se ja estava assim.
+async function gravarData(token, file, date, time) {
+  const fileData = await getFileFromGitHub(token, file);
+  const content = b64ToUtf8(fileData.content);
+
+  const configRe = /webinarDate:\{date:'[^']+',time:'[^']+'\}/;
+  if (!configRe.test(content)) throw new Error('webinarDate nao encontrado no arquivo');
+
+  // A mesma data vai para o JSON-LD do Event, que Google e IAs leem sem rodar JavaScript.
+  const [dia, mes, ano] = date.split('/');
+  const updated = content
+    .replace(configRe, `webinarDate:{date:'${date}',time:'${time}'}`)
+    .replace(/"startDate":"[^"]*"/, `"startDate":"${ano}-${mes}-${dia}T${time}:00-03:00"`);
+
+  if (updated === content) return null;
+
+  const putResp = await fetch(`https://api.github.com/repos/${REPO}/contents/${file}`, {
+    method: 'PUT',
+    headers: { Authorization: `token ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'cloudflare-pages-function' },
+    body: JSON.stringify({ message: `admin: atualiza webinario para ${date} ${time} (${file})`, content: utf8ToB64(updated), sha: fileData.sha }),
+  });
+
+  if (!putResp.ok) { const err = await putResp.json(); throw new Error(err.message || 'Falha no commit'); }
+  const result = await putResp.json();
+  return result.commit.sha.slice(0, 7);
 }
 
 export async function onRequestOptions() {
