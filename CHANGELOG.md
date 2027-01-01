@@ -1,3 +1,14 @@
+## ⏳ Aguardando confirmação — 01/01/2027 (nova tela de obrigado)
+
+**Arquivos:** `index.html`, `webinar/index.html` (rollback: commit `46eade5`).
+
+Depois do cadastro aparece um só botão, "Quero meu guia no WhatsApp", que abre o WhatsApp com a mensagem já escrita. A automação "Funil de Webinar - Mandou Primeira Mensagem" na Clint reconhece o texto "Oi! Me inscrevi no Webinar": não mudar um sem o outro.
+- Saem os botões "Confirmar presença" e "Talvez" e a espera de 15 s. `webinar_presenca` fica "Não respondeu" para novos cadastros.
+- `/r/`, `/sala-admin` e `functions/` sem mudança.
+- `lotear_audit.py`: 28/28 na principal; 24/28 em `/webinar`, como antes.
+
+---
+
 ## ⏳ Aguardando confirmação — 22/12/2026 (contraste, ícone e foto)
 
 **Arquivos:** `webinar/index.html`, `favicon.ico` (novo), `assets/viviane.webp` (novo) (rollback: commit `10d60fe`).

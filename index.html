@@ -624,47 +624,17 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
           </div>
         </div>
 
-        <!-- Confirmacao de presenca -->
-        <div class="confirm-presence" id="confirm-presence">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-          <h3>Sua vaga está reservada</h3>
-          <div class="cp-date" id="cp-date"></div>
-          <p>Ao vivo, com Viviane Rodrigues, há mais de 10 anos no mercado imobiliário. Não fica gravado.</p>
-          <div class="confirm-actions">
-            <button class="confirm-btn confirm-btn-yes" onclick="confirmarPresenca('Confirmado')">Confirmar presença</button>
-            <button class="confirm-btn confirm-btn-maybe" onclick="confirmarPresenca('Talvez')">Talvez</button>
-          </div>
-          <a class="cp-cal" id="cp-cal" href="#" target="_blank" rel="noopener">📅 Colocar na minha agenda</a>
-          <ul class="cp-list">
-            <li>Os 3 erros de quem compra sem conhecer o mercado</li>
-            <li>O mapa de bairros e o potencial de crescimento</li>
-            <li>HIS, HMP, R2V e NR na prática</li>
-          </ul>
-        </div>
-
         <!-- Sucesso ebook -->
         <div class="success-state" id="success">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-            <polyline points="22 4 12 14.01 9 11.01"/>
-          </svg>
-          <h3>Cadastro confirmado!</h3>
-          <p class="success-sub">Vaga no Webinar de <strong id="success-webinar-date"></strong> reservada</p>
-          <div class="wa-preview">
-            <div class="wa-preview-header">
-              <span class="wa-preview-avatar"><svg viewBox="0 0 24 24" fill="#fff" style="width:16px;height:16px;display:block"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>
-              <div class="wa-preview-meta"><span class="wa-preview-name">Lotear Inteligência Imobiliária</span><span class="wa-preview-time">Mensagem enviada agora</span></div>
-              <span class="wa-preview-dot"></span>
-            </div>
-            <div class="wa-preview-bubble">
-              <p>O guia de Studios em SP já está no seu WhatsApp!</p>
-              <span class="wa-preview-bubble-time">agora</span>
-            </div>
-          </div>
-          <a class="wa-cta-btn" href="https://wa.link/wwr04p" target="_blank" rel="noopener" onclick="window.trackWAClick && window.trackWAClick()">
-            <svg viewBox="0 0 24 24" fill="#fff" style="width:18px;height:18px;flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-            <span>Clique aqui para conferir</span>
+          <p class="success-sub">✓ Sua vaga no Webinar de <strong id="success-webinar-date"></strong> está reservada</p>
+          <h3>Falta um passo para receber o <span style="color:var(--gold)">seu guia</span></h3>
+          <p class="success-sub">Toque no botão e envie a mensagem que já vem escrita.</p>
+          <a class="wa-cta-btn" href="https://wa.me/552139555244?text=Oi!%20Me%20inscrevi%20no%20Webinar%20e%20quero%20receber%20o%20guia." target="_blank" rel="noopener" onclick="window.trackWAClick && window.trackWAClick()">
+            <svg viewBox="0 0 24 24" fill="#fff" style="width:18px;height:18px;flex-shrink:0;margin:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span>Quero meu guia no WhatsApp</span>
           </a>
+          <p style="margin-top:10px">O guia chega em PDF, na própria conversa.</p>
+          <a class="cp-cal" id="cp-cal" href="#" target="_blank" rel="noopener">📅 Colocar na minha agenda</a>
         </div>
       </div>
 
@@ -829,7 +799,7 @@ footer .f-contact{font-size:11px;color:var(--muted2)}
 (function(){
 'use strict';
 
-var MESES_PT=['janeiro','fevereiro','marco','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];function _wDate(){var c=CONFIG.webinarDate;if(!c)return{display:'',short:'',clint:'',detail:''};var p=c.date.split('/');var d=parseInt(p[0]),m=parseInt(p[1])-1,y=p[2];var h=c.time.split(':')[0].replace(/^0/,'');return{display:d+' de '+MESES_PT[m]+' de '+y+' - '+h+'h',short:d+'/'+p[1]+' as '+h+'h',clint:c.date+' '+c.time,detail:d+' - '+MESES_PT[m]+' - '+y+' - '+h+'h'};}function _populateCalendar(){var c=CONFIG.webinarDate;if(!c)return;var p=c.date.split('/'),t=c.time.split(':');var ini=new Date(Date.UTC(+p[2],p[1]-1,+p[0],+t[0]+3,+t[1]));if(isNaN(ini))return;var dias=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];var d=document.getElementById('cp-date');if(d)d.textContent=dias[new Date(Date.UTC(+p[2],p[1]-1,+p[0])).getUTCDay()]+', '+p[0]+'/'+p[1]+', às '+t[0].replace(/^0/,'')+'h'+(t[1]&&t[1]!=='00'?t[1]:'');var a=document.getElementById('cp-cal');if(a){var z=function(x){return x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'')};a.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Webinar Lotear: como comprar Studios em SP')+'&dates='+z(ini)+'/'+z(new Date(ini.getTime()+36e5))+'&details='+encodeURIComponent('Ao vivo, com Viviane Rodrigues. O link de acesso chega no WhatsApp oficial da Lotear.');a.onclick=function(){clearTimeout(STATE._presenceTimeout);if(typeof fbq!=='undefined')fbq('trackCustom','AddToCalendar')}}}function _populateWebinarDates(){_populateCalendar();var w=_wDate();var el;el=document.getElementById('webinar-date-display');if(el)el.textContent=w.display;el=document.getElementById('urg-date-short');if(el)el.textContent=w.short;['hero-wb-date','wbs-date'].forEach(function(i){var x=document.getElementById(i);if(x&&w.short)x.textContent=w.short.replace(' as ',' às ')});el=document.getElementById('confirm-date-short');if(el)el.textContent=w.short;el=document.getElementById('confirm-detail');if(el)el.textContent=w.detail;el=document.getElementById('wb-date-display');if(el)el.textContent='📅 '+w.display.replace(' -',' ·');
+var MESES_PT=['janeiro','fevereiro','marco','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];function _wDate(){var c=CONFIG.webinarDate;if(!c)return{display:'',short:'',clint:'',detail:''};var p=c.date.split('/');var d=parseInt(p[0]),m=parseInt(p[1])-1,y=p[2];var h=c.time.split(':')[0].replace(/^0/,'');return{display:d+' de '+MESES_PT[m]+' de '+y+' - '+h+'h',short:d+'/'+p[1]+' as '+h+'h',clint:c.date+' '+c.time,detail:d+' - '+MESES_PT[m]+' - '+y+' - '+h+'h'};}function _populateCalendar(){var c=CONFIG.webinarDate;if(!c)return;var p=c.date.split('/'),t=c.time.split(':');var ini=new Date(Date.UTC(+p[2],p[1]-1,+p[0],+t[0]+3,+t[1]));if(isNaN(ini))return;var dias=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];var d=document.getElementById('cp-date');if(d)d.textContent=dias[new Date(Date.UTC(+p[2],p[1]-1,+p[0])).getUTCDay()]+', '+p[0]+'/'+p[1]+', às '+t[0].replace(/^0/,'')+'h'+(t[1]&&t[1]!=='00'?t[1]:'');var a=document.getElementById('cp-cal');if(a){var z=function(x){return x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'')};a.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Webinar Lotear: como comprar Studios em SP')+'&dates='+z(ini)+'/'+z(new Date(ini.getTime()+36e5))+'&details='+encodeURIComponent('Ao vivo, com Viviane Rodrigues. O link de acesso chega no WhatsApp oficial da Lotear.');a.onclick=function(){if(typeof fbq!=='undefined')fbq('trackCustom','AddToCalendar')}}}function _populateWebinarDates(){_populateCalendar();var w=_wDate();var el;el=document.getElementById('webinar-date-display');if(el)el.textContent=w.display;el=document.getElementById('urg-date-short');if(el)el.textContent=w.short;['hero-wb-date','wbs-date'].forEach(function(i){var x=document.getElementById(i);if(x&&w.short)x.textContent=w.short.replace(' as ',' às ')});el=document.getElementById('confirm-date-short');if(el)el.textContent=w.short;el=document.getElementById('confirm-detail');if(el)el.textContent=w.detail;el=document.getElementById('wb-date-display');if(el)el.textContent='📅 '+w.display.replace(' -',' ·');
 el=document.getElementById('wb-desc-date');if(el&&CONFIG.webinarDate){var _h=CONFIG.webinarDate.time.split(':')[0].replace(/^0/,'');el.textContent=CONFIG.webinarDate.date.slice(0,5)+' · '+_h+'h';}}
 var CONFIG={pixelId:'2152403845552453',apiEndpoint:'/api/lead',productName:'Guia Studios SP',productCategory:'guia_studios_sp',lpSlug:'guia-investidor-studios-sp',webinarDate:{date:'03/01/2027',time:'20:00'}};
 var STATE={utms:{},fbc:null,fbp:null,fbclid:null,gclid:null,geo:null,device:{},leadData:null,engagement:{maxScroll:0,sectionsViewed:[],ctaClicks:0,timeStart:Date.now(),formStartTime:null},_evBuf:[]};
@@ -978,9 +948,9 @@ window.submitLead = async function () {
       } catch(e){}
     });
 
-  // Mostra passo de confirmacao de presenca (antes do success)
+  // Mostra a tela de obrigado
   document.getElementById('form-fields').style.display = 'none';
-  document.getElementById('confirm-presence').style.display = 'block';
+  document.getElementById('success').style.display = 'block';
 
   // Atualiza steps
   document.getElementById('step-1').classList.remove('active');
@@ -988,34 +958,8 @@ window.submitLead = async function () {
 
   // Preenche data do webinário na confirmação
   var swEl = document.getElementById('success-webinar-date');
-  if (swEl) swEl.textContent = _wDate().short;
+  if (swEl) swEl.textContent = _wDate().short.replace(' as ', ' às ');
 
-  // Se em 5s ninguem clicar em Confirmado/Talvez, revela a tela de
-  // sucesso normal (com botao manual do WhatsApp) -- NAO redireciona
-  // sozinho, so garante que ninguem fica preso na tela de confirmacao
-  STATE._presenceTimeout = setTimeout(function () {
-    var cp = document.getElementById('confirm-presence');
-    if (cp && cp.style.display !== 'none') {
-      cp.style.display = 'none';
-      document.getElementById('success').style.display = 'block';
-    }
-  }, 15000);
-
-};
-
-window.confirmarPresenca = function (valor) {
-  if (STATE._presenceTimeout) { clearTimeout(STATE._presenceTimeout); }
-
-  var phone = (STATE.leadData && STATE.leadData.phone) || '';
-  fetch('/api/confirm-presence', {
-    method:  'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body:    JSON.stringify({ phone: phone, webinar_presenca: valor }),
-  }).catch(function(){});
-
-  // Clique real do usuario -- pode redirecionar direto pro WhatsApp
-  // (gesto do usuario, nao e bloqueado por navegador mobile)
-  window.location.href = 'https://wa.link/wwr04p';
 };
 
 
